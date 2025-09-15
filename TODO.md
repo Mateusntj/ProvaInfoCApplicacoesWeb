@@ -1,0 +1,3 @@
+- [x] Editar src/pages/Inicio.jsx: Remover useState, inputs, botão e função; adicionar nome e turma.
+- [x] Editar src/pages/Multiplicar.jsx: Alterar nome da função para Multiplicar, título para "Multiplicação", função para multiplicar, corrigir botão.
+- [x] Editar src/pages/Dividir.jsx: Alterar nome da função para Dividir, título para "Divisão", função para dividir com verificação de zero, corrigir botão.
